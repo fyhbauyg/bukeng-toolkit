@@ -1,0 +1,1106 @@
+{
+  "name": "bukeng 2026.12.08",
+  "base_sha256": "bcba2792503fffc45aaf34b95160878e52b402d29ff07db6811356bb3f05d7ce",
+  "patched_sha256": "9b03acb8f4bd197d28948c122b87a80a69287db08fc7839bd3ca8eb8a40e6104",
+  "file_size": 8312720,
+  "countdown_offset": 68774,
+  "countdown_expect": "0000000000005e40",
+  "countdown_default_seconds": 120.0,
+  "patches": [
+    {
+      "offset": 72705,
+      "expected": "8d3402",
+      "patched": "2a0000"
+    },
+    {
+      "offset": 72709,
+      "expected": "011b2d2626061602a22804",
+      "patched": "0000000000000000000000"
+    },
+    {
+      "offset": 72722,
+      "expected": "062802",
+      "patched": "000000"
+    },
+    {
+      "offset": 72727,
+      "expected": "0672f3",
+      "patched": "000000"
+    },
+    {
+      "offset": 72732,
+      "expected": "700628bf38",
+      "patched": "0000000000"
+    },
+    {
+      "offset": 72738,
+      "expected": "06791101",
+      "patched": "00000000"
+    },
+    {
+      "offset": 72743,
+      "expected": "01711101",
+      "patched": "00000000"
+    },
+    {
+      "offset": 72748,
+      "expected": "012b030a2bd8",
+      "patched": "000000000000"
+    },
+    {
+      "offset": 74420,
+      "expected": "188d34",
+      "patched": "026f73"
+    },
+    {
+      "offset": 74425,
+      "expected": "011e2d2226061602a2061703a228040000062802000006723501",
+      "patched": "0a72ef050070720f040070737402000a6f7502000a2a00000000"
+    },
+    {
+      "offset": 74452,
+      "expected": "7006192d09262626262b0a0a2bdc28f537",
+      "patched": "0000000000000000000000000000000000"
+    },
+    {
+      "offset": 74470,
+      "expected": "062b",
+      "patched": "0000"
+    },
+    {
+      "offset": 75028,
+      "expected": "178d34020001152d2126061602a22804",
+      "patched": "720f0400702a00000000000000000000"
+    },
+    {
+      "offset": 75046,
+      "expected": "062802",
+      "patched": "000000"
+    },
+    {
+      "offset": 75051,
+      "expected": "06724b01",
+      "patched": "00000000"
+    },
+    {
+      "offset": 75056,
+      "expected": "700628bf38",
+      "patched": "0000000000"
+    },
+    {
+      "offset": 75062,
+      "expected": "0674bc02",
+      "patched": "00000000"
+    },
+    {
+      "offset": 75067,
+      "expected": "012b030a2bdd",
+      "patched": "000000000000"
+    },
+    {
+      "offset": 75088,
+      "expected": "178d34020001162c2126061602a22804",
+      "patched": "729d0300702a00000000000000000000"
+    },
+    {
+      "offset": 75106,
+      "expected": "062802",
+      "patched": "000000"
+    },
+    {
+      "offset": 75111,
+      "expected": "06726101",
+      "patched": "00000000"
+    },
+    {
+      "offset": 75116,
+      "expected": "700628bf38",
+      "patched": "0000000000"
+    },
+    {
+      "offset": 75122,
+      "expected": "0674bc02",
+      "patched": "00000000"
+    },
+    {
+      "offset": 75127,
+      "expected": "012b030a2bdd",
+      "patched": "000000000000"
+    },
+    {
+      "offset": 79976,
+      "expected": "2d",
+      "patched": "2b"
+    },
+    {
+      "offset": 104429,
+      "expected": "2804",
+      "patched": "172a"
+    },
+    {
+      "offset": 104433,
+      "expected": "062802",
+      "patched": "000000"
+    },
+    {
+      "offset": 104438,
+      "expected": "06729d03",
+      "patched": "00000000"
+    },
+    {
+      "offset": 104443,
+      "expected": "701428bf38",
+      "patched": "0000000000"
+    },
+    {
+      "offset": 104449,
+      "expected": "06791101",
+      "patched": "00000000"
+    },
+    {
+      "offset": 104454,
+      "expected": "01711101",
+      "patched": "00000000"
+    },
+    {
+      "offset": 104459,
+      "expected": "01",
+      "patched": "00"
+    },
+    {
+      "offset": 104465,
+      "expected": "2804",
+      "patched": "162a"
+    },
+    {
+      "offset": 104469,
+      "expected": "062802",
+      "patched": "000000"
+    },
+    {
+      "offset": 104474,
+      "expected": "0672b303",
+      "patched": "00000000"
+    },
+    {
+      "offset": 104479,
+      "expected": "701428bf38",
+      "patched": "0000000000"
+    },
+    {
+      "offset": 104485,
+      "expected": "06791101",
+      "patched": "00000000"
+    },
+    {
+      "offset": 104490,
+      "expected": "01711101",
+      "patched": "00000000"
+    },
+    {
+      "offset": 104495,
+      "expected": "01",
+      "patched": "00"
+    },
+    {
+      "offset": 104501,
+      "expected": "2804",
+      "patched": "172a"
+    },
+    {
+      "offset": 104505,
+      "expected": "062802",
+      "patched": "000000"
+    },
+    {
+      "offset": 104510,
+      "expected": "0672c903",
+      "patched": "00000000"
+    },
+    {
+      "offset": 104515,
+      "expected": "701428bf38",
+      "patched": "0000000000"
+    },
+    {
+      "offset": 104521,
+      "expected": "06791101",
+      "patched": "00000000"
+    },
+    {
+      "offset": 104526,
+      "expected": "01711101",
+      "patched": "00000000"
+    },
+    {
+      "offset": 104531,
+      "expected": "01",
+      "patched": "00"
+    },
+    {
+      "offset": 104537,
+      "expected": "2804",
+      "patched": "172a"
+    },
+    {
+      "offset": 104541,
+      "expected": "062802",
+      "patched": "000000"
+    },
+    {
+      "offset": 104546,
+      "expected": "0672df03",
+      "patched": "00000000"
+    },
+    {
+      "offset": 104551,
+      "expected": "701428bf38",
+      "patched": "0000000000"
+    },
+    {
+      "offset": 104557,
+      "expected": "06791101",
+      "patched": "00000000"
+    },
+    {
+      "offset": 104562,
+      "expected": "01711101",
+      "patched": "00000000"
+    },
+    {
+      "offset": 104567,
+      "expected": "01",
+      "patched": "00"
+    },
+    {
+      "offset": 104585,
+      "expected": "8d3402",
+      "patched": "2a0000"
+    },
+    {
+      "offset": 104589,
+      "expected": "01152d2626061602a22804",
+      "patched": "0000000000000000000000"
+    },
+    {
+      "offset": 104602,
+      "expected": "062802",
+      "patched": "000000"
+    },
+    {
+      "offset": 104607,
+      "expected": "0672f503",
+      "patched": "00000000"
+    },
+    {
+      "offset": 104612,
+      "expected": "700628bf38",
+      "patched": "0000000000"
+    },
+    {
+      "offset": 104618,
+      "expected": "06791101",
+      "patched": "00000000"
+    },
+    {
+      "offset": 104623,
+      "expected": "01711101",
+      "patched": "00000000"
+    },
+    {
+      "offset": 104628,
+      "expected": "012b030a2bd8",
+      "patched": "000000000000"
+    },
+    {
+      "offset": 104648,
+      "expected": "178d3402",
+      "patched": "162a0000"
+    },
+    {
+      "offset": 104653,
+      "expected": "01192d2626061602a22804",
+      "patched": "0000000000000000000000"
+    },
+    {
+      "offset": 104666,
+      "expected": "062802",
+      "patched": "000000"
+    },
+    {
+      "offset": 104671,
+      "expected": "06720b04",
+      "patched": "00000000"
+    },
+    {
+      "offset": 104676,
+      "expected": "700628bf38",
+      "patched": "0000000000"
+    },
+    {
+      "offset": 104682,
+      "expected": "06791101",
+      "patched": "00000000"
+    },
+    {
+      "offset": 104687,
+      "expected": "01711101",
+      "patched": "00000000"
+    },
+    {
+      "offset": 104692,
+      "expected": "012b030a2bd8",
+      "patched": "000000000000"
+    },
+    {
+      "offset": 104712,
+      "expected": "198d34020001152d2b26061602a20617038c1101",
+      "patched": "04252c066f3303000a2a262a0000000000000000"
+    },
+    {
+      "offset": 104733,
+      "expected": "01a2061804a22804",
+      "patched": "0000000000000000"
+    },
+    {
+      "offset": 104743,
+      "expected": "062802",
+      "patched": "000000"
+    },
+    {
+      "offset": 104748,
+      "expected": "06722104",
+      "patched": "00000000"
+    },
+    {
+      "offset": 104753,
+      "expected": "70061b2d09262626262b0a0a2bd328f537",
+      "patched": "0000000000000000000000000000000000"
+    },
+    {
+      "offset": 104771,
+      "expected": "062b",
+      "patched": "0000"
+    },
+    {
+      "offset": 104789,
+      "expected": "8d3402",
+      "patched": "2a0000"
+    },
+    {
+      "offset": 104793,
+      "expected": "011a2d2626061602a22804",
+      "patched": "0000000000000000000000"
+    },
+    {
+      "offset": 104806,
+      "expected": "062802",
+      "patched": "000000"
+    },
+    {
+      "offset": 104811,
+      "expected": "06723704",
+      "patched": "00000000"
+    },
+    {
+      "offset": 104816,
+      "expected": "700628bf38",
+      "patched": "0000000000"
+    },
+    {
+      "offset": 104822,
+      "expected": "06791101",
+      "patched": "00000000"
+    },
+    {
+      "offset": 104827,
+      "expected": "01711101",
+      "patched": "00000000"
+    },
+    {
+      "offset": 104832,
+      "expected": "012b030a2bd8",
+      "patched": "000000000000"
+    },
+    {
+      "offset": 104853,
+      "expected": "8d3402",
+      "patched": "2a0000"
+    },
+    {
+      "offset": 104857,
+      "expected": "011b2d2626061602a22804",
+      "patched": "0000000000000000000000"
+    },
+    {
+      "offset": 104870,
+      "expected": "062802",
+      "patched": "000000"
+    },
+    {
+      "offset": 104875,
+      "expected": "06724d04",
+      "patched": "00000000"
+    },
+    {
+      "offset": 104880,
+      "expected": "700628bf38",
+      "patched": "0000000000"
+    },
+    {
+      "offset": 104886,
+      "expected": "06791101",
+      "patched": "00000000"
+    },
+    {
+      "offset": 104891,
+      "expected": "01711101",
+      "patched": "00000000"
+    },
+    {
+      "offset": 104896,
+      "expected": "012b030a2bd8",
+      "patched": "000000000000"
+    },
+    {
+      "offset": 104905,
+      "expected": "280400",
+      "patched": "73db04"
+    },
+    {
+      "offset": 104910,
+      "expected": "2802",
+      "patched": "2a00"
+    },
+    {
+      "offset": 104914,
+      "expected": "06726304",
+      "patched": "00000000"
+    },
+    {
+      "offset": 104919,
+      "expected": "701428bf38",
+      "patched": "0000000000"
+    },
+    {
+      "offset": 104925,
+      "expected": "0674c9",
+      "patched": "000000"
+    },
+    {
+      "offset": 104930,
+      "expected": "02",
+      "patched": "00"
+    },
+    {
+      "offset": 115681,
+      "expected": "09",
+      "patched": "17"
+    },
+    {
+      "offset": 115712,
+      "expected": "188d3402",
+      "patched": "172a0000"
+    },
+    {
+      "offset": 115717,
+      "expected": "01162c2a26061602a2061703a22804",
+      "patched": "000000000000000000000000000000"
+    },
+    {
+      "offset": 115734,
+      "expected": "062802",
+      "patched": "000000"
+    },
+    {
+      "offset": 115739,
+      "expected": "0672ef05",
+      "patched": "00000000"
+    },
+    {
+      "offset": 115744,
+      "expected": "700628bf38",
+      "patched": "0000000000"
+    },
+    {
+      "offset": 115750,
+      "expected": "06791101",
+      "patched": "00000000"
+    },
+    {
+      "offset": 115755,
+      "expected": "01711101",
+      "patched": "00000000"
+    },
+    {
+      "offset": 115760,
+      "expected": "012b030a2bd4",
+      "patched": "000000000000"
+    },
+    {
+      "offset": 118297,
+      "expected": "2804",
+      "patched": "172a"
+    },
+    {
+      "offset": 118301,
+      "expected": "062802",
+      "patched": "000000"
+    },
+    {
+      "offset": 118306,
+      "expected": "06729f06",
+      "patched": "00000000"
+    },
+    {
+      "offset": 118311,
+      "expected": "701428bf38",
+      "patched": "0000000000"
+    },
+    {
+      "offset": 118317,
+      "expected": "06791101",
+      "patched": "00000000"
+    },
+    {
+      "offset": 118322,
+      "expected": "01711101",
+      "patched": "00000000"
+    },
+    {
+      "offset": 118327,
+      "expected": "01",
+      "patched": "00"
+    },
+    {
+      "offset": 8278533,
+      "expected": "1523",
+      "patched": "7168"
+    },
+    {
+      "offset": 8278536,
+      "expected": "44",
+      "patched": "74"
+    },
+    {
+      "offset": 8278538,
+      "expected": "6e",
+      "patched": "74"
+    },
+    {
+      "offset": 8278540,
+      "expected": "22",
+      "patched": "70"
+    },
+    {
+      "offset": 8278542,
+      "expected": "5e",
+      "patched": "73"
+    },
+    {
+      "offset": 8278544,
+      "expected": "4c",
+      "patched": "3a"
+    },
+    {
+      "offset": 8278546,
+      "expected": "50",
+      "patched": "2f"
+    },
+    {
+      "offset": 8278548,
+      "expected": "43",
+      "patched": "2f"
+    },
+    {
+      "offset": 8278550,
+      "expected": "4b",
+      "patched": "74"
+    },
+    {
+      "offset": 8278552,
+      "expected": "6e",
+      "patched": "6f"
+    },
+    {
+      "offset": 8278554,
+      "expected": "001552",
+      "patched": "6b0065"
+    },
+    {
+      "offset": 8278558,
+      "expected": "3e",
+      "patched": "6e"
+    },
+    {
+      "offset": 8278560,
+      "expected": "48",
+      "patched": "2d"
+    },
+    {
+      "offset": 8278562,
+      "expected": "4b",
+      "patched": "70"
+    },
+    {
+      "offset": 8278564,
+      "expected": "46",
+      "patched": "6c"
+    },
+    {
+      "offset": 8278566,
+      "expected": "4c",
+      "patched": "61"
+    },
+    {
+      "offset": 8278568,
+      "expected": "50",
+      "patched": "6e"
+    },
+    {
+      "offset": 8278570,
+      "expected": "43",
+      "patched": "2d"
+    },
+    {
+      "offset": 8278572,
+      "expected": "4b",
+      "patched": "63"
+    },
+    {
+      "offset": 8278574,
+      "expected": "67",
+      "patched": "6e"
+    },
+    {
+      "offset": 8278576,
+      "expected": "001567",
+      "patched": "2e0078"
+    },
+    {
+      "offset": 8278580,
+      "expected": "6b",
+      "patched": "69"
+    },
+    {
+      "offset": 8278582,
+      "expected": "67",
+      "patched": "61"
+    },
+    {
+      "offset": 8278584,
+      "expected": "54",
+      "patched": "6f"
+    },
+    {
+      "offset": 8278586,
+      "expected": "34",
+      "patched": "6d"
+    },
+    {
+      "offset": 8278588,
+      "expected": "4c",
+      "patched": "69"
+    },
+    {
+      "offset": 8278590,
+      "expected": "50",
+      "patched": "6d"
+    },
+    {
+      "offset": 8278592,
+      "expected": "43",
+      "patched": "69"
+    },
+    {
+      "offset": 8278594,
+      "expected": "4b",
+      "patched": "6d"
+    },
+    {
+      "offset": 8278596,
+      "expected": "68",
+      "patched": "6f"
+    },
+    {
+      "offset": 8278598,
+      "expected": "001527",
+      "patched": "2e0063"
+    },
+    {
+      "offset": 8278602,
+      "expected": "38",
+      "patched": "6f"
+    },
+    {
+      "offset": 8278604,
+      "expected": "5f",
+      "patched": "6d"
+    },
+    {
+      "offset": 8278606,
+      "expected": "39",
+      "patched": "2f"
+    },
+    {
+      "offset": 8278608,
+      "expected": "6a",
+      "patched": "76"
+    },
+    {
+      "offset": 8278610,
+      "expected": "4c",
+      "patched": "31"
+    },
+    {
+      "offset": 8278612,
+      "expected": "50",
+      "patched": "2f"
+    },
+    {
+      "offset": 8278614,
+      "expected": "43",
+      "patched": "63"
+    },
+    {
+      "offset": 8278616,
+      "expected": "4b",
+      "patched": "68"
+    },
+    {
+      "offset": 8278618,
+      "expected": "68",
+      "patched": "61"
+    },
+    {
+      "offset": 8278620,
+      "expected": "01152b",
+      "patched": "74002f"
+    },
+    {
+      "offset": 8278624,
+      "expected": "47",
+      "patched": "63"
+    },
+    {
+      "offset": 8278626,
+      "expected": "74",
+      "patched": "6f"
+    },
+    {
+      "offset": 8278628,
+      "expected": "60",
+      "patched": "6d"
+    },
+    {
+      "offset": 8278630,
+      "expected": "23",
+      "patched": "70"
+    },
+    {
+      "offset": 8278632,
+      "expected": "4c",
+      "patched": "6c"
+    },
+    {
+      "offset": 8278634,
+      "expected": "50",
+      "patched": "65"
+    },
+    {
+      "offset": 8278636,
+      "expected": "43",
+      "patched": "74"
+    },
+    {
+      "offset": 8278638,
+      "expected": "4c",
+      "patched": "69"
+    },
+    {
+      "offset": 8278640,
+      "expected": "64",
+      "patched": "6f"
+    },
+    {
+      "offset": 8278642,
+      "expected": "00154d",
+      "patched": "6e0073"
+    },
+    {
+      "offset": 8278646,
+      "expected": "320048",
+      "patched": "006774"
+    },
+    {
+      "offset": 8278650,
+      "expected": "6b",
+      "patched": "70"
+    },
+    {
+      "offset": 8278652,
+      "expected": "37",
+      "patched": "2d"
+    },
+    {
+      "offset": 8278654,
+      "expected": "4c",
+      "patched": "63"
+    },
+    {
+      "offset": 8278656,
+      "expected": "50",
+      "patched": "71"
+    },
+    {
+      "offset": 8278658,
+      "expected": "43",
+      "patched": "74"
+    },
+    {
+      "offset": 8278660,
+      "expected": "4c",
+      "patched": "34"
+    },
+    {
+      "offset": 8278662,
+      "expected": "65",
+      "patched": "30"
+    },
+    {
+      "offset": 8278664,
+      "expected": "001557",
+      "patched": "33006d"
+    },
+    {
+      "offset": 8278668,
+      "expected": "2f",
+      "patched": "32"
+    },
+    {
+      "offset": 8278670,
+      "expected": "3f",
+      "patched": "70"
+    },
+    {
+      "offset": 8278672,
+      "expected": "2e",
+      "patched": "78"
+    },
+    {
+      "offset": 8278674,
+      "expected": "56",
+      "patched": "74"
+    },
+    {
+      "offset": 8278676,
+      "expected": "4c",
+      "patched": "30"
+    },
+    {
+      "offset": 8278678,
+      "expected": "50",
+      "patched": "66"
+    },
+    {
+      "offset": 8278680,
+      "expected": "43",
+      "patched": "30"
+    },
+    {
+      "offset": 8278682,
+      "expected": "4d",
+      "patched": "34"
+    },
+    {
+      "offset": 8278684,
+      "expected": "21",
+      "patched": "6c"
+    },
+    {
+      "offset": 8278686,
+      "expected": "001523",
+      "patched": "700072"
+    },
+    {
+      "offset": 8278690,
+      "expected": "29",
+      "patched": "75"
+    },
+    {
+      "offset": 8278692,
+      "expected": "5b",
+      "patched": "69"
+    },
+    {
+      "offset": 8278694,
+      "expected": "74",
+      "patched": "71"
+    },
+    {
+      "offset": 8278696,
+      "expected": "5e",
+      "patched": "66"
+    },
+    {
+      "offset": 8278698,
+      "expected": "4c",
+      "patched": "33"
+    },
+    {
+      "offset": 8278700,
+      "expected": "50",
+      "patched": "66"
+    },
+    {
+      "offset": 8278702,
+      "expected": "43",
+      "patched": "71"
+    },
+    {
+      "offset": 8278704,
+      "expected": "4c",
+      "patched": "37"
+    },
+    {
+      "offset": 8278706,
+      "expected": "65",
+      "patched": "71"
+    },
+    {
+      "offset": 8278708,
+      "expected": "00154b",
+      "patched": "640038"
+    },
+    {
+      "offset": 8278712,
+      "expected": "6f",
+      "patched": "34"
+    },
+    {
+      "offset": 8278714,
+      "expected": "31",
+      "patched": "73"
+    },
+    {
+      "offset": 8278716,
+      "expected": "47",
+      "patched": "36"
+    },
+    {
+      "offset": 8278718,
+      "expected": "33",
+      "patched": "6a"
+    },
+    {
+      "offset": 8278720,
+      "expected": "4c",
+      "patched": "6d"
+    },
+    {
+      "offset": 8278722,
+      "expected": "50",
+      "patched": "34"
+    },
+    {
+      "offset": 8278724,
+      "expected": "43",
+      "patched": "33"
+    },
+    {
+      "offset": 8278726,
+      "expected": "4c",
+      "patched": "68"
+    },
+    {
+      "offset": 8278728,
+      "expected": "6e",
+      "patched": "38"
+    },
+    {
+      "offset": 8278730,
+      "expected": "00155d",
+      "patched": "35006e"
+    },
+    {
+      "offset": 8278734,
+      "expected": "38",
+      "patched": "64"
+    },
+    {
+      "offset": 8278736,
+      "expected": "44",
+      "patched": "6c"
+    },
+    {
+      "offset": 8278738,
+      "expected": "2f",
+      "patched": "76"
+    },
+    {
+      "offset": 8278740,
+      "expected": "69",
+      "patched": "62"
+    },
+    {
+      "offset": 8278742,
+      "expected": "4c",
+      "patched": "71"
+    },
+    {
+      "offset": 8278744,
+      "expected": "50",
+      "patched": "79"
+    },
+    {
+      "offset": 8278746,
+      "expected": "43",
+      "patched": "62"
+    },
+    {
+      "offset": 8278748,
+      "expected": "4d",
+      "patched": "77"
+    },
+    {
+      "offset": 8278750,
+      "expected": "23",
+      "patched": "00"
+    },
+    {
+      "offset": 8279127,
+      "expected": "155a",
+      "patched": "0d42"
+    },
+    {
+      "offset": 8279130,
+      "expected": "25",
+      "patched": "65"
+    },
+    {
+      "offset": 8279132,
+      "expected": "64",
+      "patched": "61"
+    },
+    {
+      "offset": 8279134,
+      "expected": "67",
+      "patched": "72"
+    },
+    {
+      "offset": 8279136,
+      "expected": "5b",
+      "patched": "65"
+    },
+    {
+      "offset": 8279138,
+      "expected": "4c",
+      "patched": "72"
+    },
+    {
+      "offset": 8279140,
+      "expected": "50",
+      "patched": "00"
+    }
+  ]
+}
